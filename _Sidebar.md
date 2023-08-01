@@ -1,1 +1,0 @@
-[1. Входная точка общения бота с пользователем.](https://github.com/Leshka290/AnimalShelterBot/wiki)
